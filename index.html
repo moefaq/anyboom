@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnyBoom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AnyBoom</h1>
+        <div class="controls">
+            <div class="control-group">
+                <label>Width:</label>
+                <input type="number" id="widthInput" value="1024" min="256" max="2048">
+            </div>
+            <div class="control-group">
+                <label>Height:</label>
+                <input type="number" id="heightInput" value="1024" min="256" max="2048">
+            </div>
+            <button id="resetButton">Reset</button>
+            <button id="addImageButton">Add Image</button>
+            <input type="file" id="imageInput" accept="image/*" class="hidden-input">
+        </div>
+        <canvas id="canvas"></canvas>
+        <img id="canvasPreview" alt="Preview" />
+        <div class="info" id="info"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

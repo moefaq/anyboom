@@ -1,0 +1,12 @@
+[
+  { "x": 675, "y": -61, "rotation": 18, "scaleX": 0.68, "scaleY": 0.68 },
+  { "x": 187, "y": 91, "rotation": 338, "scaleX": 0.47, "scaleY": 0.47 },
+  { "x": -45, "y": 568, "rotation": 288, "scaleX": 0.56, "scaleY": 0.56 },
+  { "x": 390, "y": 374, "rotation": 316, "scaleX": 0.42, "scaleY": 0.42 },
+  { "x": 752, "y": 382, "rotation": 38, "scaleX": 0.3, "scaleY": 0.3 },
+  { "x": 970, "y": 459, "rotation": 60, "scaleX": 0.35, "scaleY": 0.35 },
+  { "x": 533, "y": 733, "rotation": 200, "scaleX": 0.25, "scaleY": 0.25 },
+  { "x": 285, "y": 1075, "rotation": 230, "scaleX": 0.46, "scaleY": 0.46 },
+  { "x": 585, "y": 950, "rotation": 196, "scaleX": 0.3, "scaleY": 0.3 },
+  { "x": 1073, "y": 797, "rotation": 138, "scaleX": 0.66, "scaleY": 0.66 }
+]
